@@ -1,6 +1,6 @@
-import { SlashCommandBuilder, EmbedBuilder, PermissionFlagsBits, MessageFlags } from 'discord.js';
+const { SlashCommandBuilder, EmbedBuilder, PermissionFlagsBits, MessageFlags } = require('discord.js');
 
-export default {
+module.exports = {
     data: new SlashCommandBuilder()
         .setName('logevent')
         .setDescription('Log and announce a Roblox event without a join button.')
@@ -62,7 +62,7 @@ export default {
             }
 
             const eventEmbed = new EmbedBuilder()
-                .setColor(0xD6AB29)
+                .setColor(0xc9a75a)
                 .setTitle(`📢 Event: ${eventType}`)
                 .setURL(parsedUrl.href)
                 .addFields(
